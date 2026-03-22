@@ -82,15 +82,4 @@ All brand names, images, and content are used for learning and showcase purposes
 
 ---
 
-## 🙌 Author
 
-**Papai Roy**
-YouTube: *Axom Booster*
-
-* GitHub: [https://github.com/axombooster](https://github.com/axombooster)
-* Telegram: [https://t.me/axombooster](https://t.me/axombooster)
-* WhatsApp Channel: [https://whatsapp.com/channel/0029Vae59vQCBtxCu5hLB01Q](https://whatsapp.com/channel/0029Vae59vQCBtxCu5hLB01Q)
-
----
-
-⭐ If you like this project, don’t forget to **star the repository**!
